@@ -61,4 +61,4 @@ macOS 15 以降：`SRec.app` をダブルクリックして警告を表示した
 | yt-dlp | Unlicense | https://github.com/yt-dlp/yt-dlp |
 | FFmpeg | GPL v2 以降 | https://ffmpeg.org |
 
-FFmpeg のライセンス全文は `THIRD_PARTY_LICENSES` を参照してください。
+FFmpeg のライセンス全文は LICENSE-ffmpeg.txt、ソースの入手先は SOURCES.txt に記載しています。
