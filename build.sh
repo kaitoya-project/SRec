@@ -35,7 +35,7 @@ if [ -f vendor/ffmpeg ]; then
   codesign --force -s - "$APP/Contents/Resources/ffmpeg" 2>/dev/null || true
 fi
 
-for f in LICENSE-yt-dlp.txt LICENSE-ffmpeg.txt SOURCES.txt; do
+for f in LICENSE-yt-dlp.txt LICENSE-ffmpeg.txt LICENSE-python.txt SOURCES.txt; do
   if [ -f "vendor/$f" ]; then
     cp "vendor/$f" "$APP/Contents/Resources/"
   fi
