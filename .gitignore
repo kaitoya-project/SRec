@@ -60,3 +60,9 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# SRec
+build/
+vendor/ytdlp/
+vendor/ffmpeg
+.DS_Store
