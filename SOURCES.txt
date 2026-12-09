@@ -10,11 +10,27 @@ yt-dlp
 --------------------------------------------------
 FFmpeg
   ライセンス: GPL v2 以降（--enable-gpl ビルド）
-  ソースコード: https://ffmpeg.org/download.html
+  バージョン: 7.1.1
+  ソースコード: https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz
   ライセンス全文: LICENSE-ffmpeg.txt
   ビルド提供元: https://www.martin-riedl.de
-  バージョン: 7.1.1
+
+  ビルド時のconfigureオプション:
+    --prefix=/Volumes/ffmpeg_amd64/out
+    --pkg-config-flags=--static
+    --extra-version=https://www.martin-riedl.de
+    --enable-gray
+    --enable-libxml2
+    --enable-gpl
+
+--------------------------------------------------
+Python（yt-dlp のバイナリに同梱されているランタイム）
+  ライセンス: Python Software Foundation License
+  ライセンス全文: LICENSE-python.txt
+  入手先: https://www.python.org
 
 --------------------------------------------------
 FFmpeg は GPL で配布されており、本アプリはそのバイナリを
-改変せずに同梱しています。ソースコードは上記 URL から入手できます。
+改変せずに同梱しています。本アプリはFFmpegを外部プロセスとして
+呼び出しているのみで、リンクはしていません。そのため本アプリ本体の
+ソースコードは GPL の対象ではありません。
