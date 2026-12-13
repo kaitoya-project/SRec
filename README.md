@@ -10,7 +10,7 @@ SHOWROOMのライブを自動で監視し、配信が始まると録画を開始
 
 ## ダウンロード
 
-Releases から最新の `https://github.com/kaitoya-project/SRec/releases/latest` をダウンロードしてください。
+Releases から最新の `dmg` をダウンロードしてください。
 
 ## インストール
 
